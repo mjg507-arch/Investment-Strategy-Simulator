@@ -1,5 +1,10 @@
 # Investment Strategy Simulator
+## Project Authors
 
+- Matthew Gorth
+- Chase Cohen
+
+University of Miami | BTE 320 | Fall 2026
 ## Project Overview
 
 The Investment Strategy Simulator is a Python-based application that analyzes historical investment performance and compares the risk and returns of different portfolio strategies using 20 years of S&P 500 and 10-year U.S. Treasury bond return data from 2006 to 2025.
